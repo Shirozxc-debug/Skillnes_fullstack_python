@@ -46,7 +46,7 @@ print("Hola" + str(numero) + "!")
 
 
 
-# 4. Imprime "Me encanta comer X e Y" con dos de tus comidas favoritas
+# 4. Imprime "Me encanta comer X e/y Y" con dos de tus comidas favoritas
 #    a) Usando .format()
 #    b) Usando f-strings
 # ---------------------------------------------------------------
