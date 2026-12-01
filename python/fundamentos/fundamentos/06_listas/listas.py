@@ -159,13 +159,22 @@ lista_series = ["Breaking Bad", "Stranger Things", "The walking Dead"]
 
 # # list.append(valor):  añade un valor al final de la lista.
 lista_series.append("The Witcher")
-# list.pop(índice): # elimina un valor en la posición dada. Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
+print(lista_series)
+
+# list.pop(índice): # elimina un valor en la posición dada. Si no se pasa ningún parámetro,
+#  se eliminará el último valor en la lista.
 lista_series.pop(1)
-# list.index(valor): # devuelve el índice (posición) del valor dado si existe en la lista y genera un error si no existe.
+print(lista_series)
+
+# list.index(valor): # devuelve el índice (posición) del valor dado si existe en la lista y
+#  genera un error si no existe.
 lista_series.index("The walking Dead")
+print("El índice de 'The walking Dead' es:", lista_series.index("The walking Dead"))
+
 # list.reverse(): # invierte el orden de los elementos, en su lugar.
 lista_series.reverse()
+print(lista_series)
+
 # list.sort(): # ordena los elementos de menor a mayor, o alfabéticamente para cadenas.
 lista_series.sort()
-
 print(lista_series)
