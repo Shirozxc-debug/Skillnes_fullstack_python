@@ -40,7 +40,7 @@ print("Hola", numero, "!")
 
 
 # b) Usando +
-print("Hola, " + str(numero) + "!")
+print("Hola" + str(numero) + "!")
 # BONUS: Corrige el error con conversión de tipos si aparece.
 
 
@@ -55,11 +55,11 @@ comida2 = "hamburguesa"
 
 
 # a) Con .format()
-print("Me encanta comer {} e {}".format(comida1, comida2))
+print("Me encanta comer {} y {}".format(comida1, comida2))
 
 
 # b) Con f-string
-print(f"Me encanta comer {comida1} e {comida2}")
+print(f"Me encanta comer {comida1} y {comida2}")
 
 
 
@@ -67,7 +67,7 @@ print(f"Me encanta comer {comida1} e {comida2}")
 # Desafío bonus: Usa al menos un método de cadena adicional..
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
-print(f"Me encanta comer {comida1.upper()} e {comida2.lower()}")
+print(f"Me encanta comer {comida1.upper()} y {comida2.lower()}")
 
 # Desafio extra:
 # Crear una lista con las letras separadas de la palabra
